@@ -1,2 +1,2 @@
 - [[lucc-yr project]]
-[mapping] (#A-section)
+[mapping](#A-section)
